@@ -1,0 +1,34 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "worth_a_look": {
+        "default": "mdi:telescope"
+      }
+    },
+    "sensor": {
+      "verdict": {
+        "default": "mdi:weather-night",
+        "state": {
+          "worth": "mdi:creation",
+          "no": "mdi:weather-cloudy",
+          "unknown": "mdi:help-circle-outline"
+        }
+      },
+      "clouds": {
+        "default": "mdi:cloud-percent"
+      },
+      "moon": {
+        "default": "mdi:moon-waning-gibbous"
+      },
+      "iss_pass": {
+        "default": "mdi:space-station"
+      },
+      "aurora": {
+        "default": "mdi:aurora"
+      },
+      "dark_from": {
+        "default": "mdi:weather-sunset-down"
+      }
+    }
+  }
+}

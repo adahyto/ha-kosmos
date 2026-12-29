@@ -1,0 +1,108 @@
+{
+  "title": "Kosmos: tonight's sky",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Whose sky?",
+        "description": "Once an hour Home Assistant will ask kosmos.info.pl for the forecast. It sends the place rounded to 0.1° (about 10 km), your time zone and the version of this integration; the server also sees your IP address, as with any website. Privacy: {privacy}",
+        "data": {
+          "name": "Name",
+          "location": "Place"
+        },
+        "data_description": {
+          "location": "By default your home. Only the rounded place is kept."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "kosmos.info.pl did not answer. Try again in a moment."
+    },
+    "abort": {
+      "already_configured": "This place is already added."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "worth_a_look": {
+        "name": "Worth a look tonight",
+        "state": {
+          "off": "No",
+          "on": "Yes"
+        }
+      }
+    },
+    "sensor": {
+      "verdict": {
+        "name": "Verdict for tonight",
+        "state": {
+          "worth": "Worth it",
+          "maybe": "Maybe",
+          "no": "Not worth it",
+          "unknown": "Not known yet"
+        },
+        "state_attributes": {
+          "date": {
+            "name": "Evening of"
+          },
+          "reason": {
+            "name": "Why",
+            "state": {
+              "clear": "Clear sky",
+              "iss": "The Space Station passes in a clear sky",
+              "aurora": "A chance of the aurora in a gap in the clouds",
+              "bright_moon": "Clear, but a bright Moon",
+              "short_gap": "A short break in the clouds",
+              "overcast": "Overcast all night",
+              "no_forecast": "No cloud forecast yet",
+              "no_night": "It does not get fully dark",
+              "too_early": "Too early for a cloud forecast"
+            }
+          },
+          "best_from": {
+            "name": "Best from"
+          },
+          "best_until": {
+            "name": "Best until"
+          },
+          "next_nights": {
+            "name": "Next nights"
+          }
+        }
+      },
+      "clouds": {
+        "name": "Clouds tonight"
+      },
+      "moon": {
+        "name": "Moon lit"
+      },
+      "iss_pass": {
+        "name": "Next Space Station pass",
+        "state_attributes": {
+          "until": {
+            "name": "Until"
+          },
+          "highest": {
+            "name": "Highest above the horizon (°)"
+          }
+        }
+      },
+      "aurora": {
+        "name": "Aurora tonight",
+        "state": {
+          "none": "No chance",
+          "camera": "Possible on photos",
+          "horizon": "Possible low in the sky",
+          "high": "Possible high in the sky"
+        }
+      },
+      "dark_from": {
+        "name": "Dark from",
+        "state_attributes": {
+          "until": {
+            "name": "Until"
+          }
+        }
+      }
+    }
+  }
+}

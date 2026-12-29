@@ -1,0 +1,108 @@
+{
+  "title": "Kosmos: niebo dziś w nocy",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Czyje niebo?",
+        "description": "Raz na godzinę Home Assistant zapyta kosmos.info.pl o prognozę. Wysyła miejsce zaokrąglone do 0,1° (ok. 10 km), strefę czasową i wersję tego dodatku; serwer widzi też Twój adres IP, jak każda strona. Prywatność: {privacy}",
+        "data": {
+          "name": "Nazwa",
+          "location": "Miejsce"
+        },
+        "data_description": {
+          "location": "Domyślnie Twój dom. Zapisane zostaje tylko miejsce zaokrąglone."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "kosmos.info.pl nie odpowiada. Spróbuj za chwilę."
+    },
+    "abort": {
+      "already_configured": "To miejsce już jest dodane."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "worth_a_look": {
+        "name": "Warto dziś popatrzeć",
+        "state": {
+          "off": "Nie",
+          "on": "Tak"
+        }
+      }
+    },
+    "sensor": {
+      "verdict": {
+        "name": "Ocena nocy",
+        "state": {
+          "worth": "Warto",
+          "maybe": "Może",
+          "no": "Nie warto",
+          "unknown": "Jeszcze nie wiadomo"
+        },
+        "state_attributes": {
+          "date": {
+            "name": "Wieczór dnia"
+          },
+          "reason": {
+            "name": "Dlaczego",
+            "state": {
+              "clear": "Czyste niebo",
+              "iss": "Stacja kosmiczna przeleci po czystym niebie",
+              "aurora": "Szansa na zorzę w przerwie między chmurami",
+              "bright_moon": "Czysto, ale świeci jasny Księżyc",
+              "short_gap": "Krótka przerwa w chmurach",
+              "overcast": "Pochmurno całą noc",
+              "no_forecast": "Nie ma jeszcze prognozy chmur",
+              "no_night": "Nie zrobi się całkiem ciemno",
+              "too_early": "Za wcześnie na prognozę chmur"
+            }
+          },
+          "best_from": {
+            "name": "Najlepiej od"
+          },
+          "best_until": {
+            "name": "Najlepiej do"
+          },
+          "next_nights": {
+            "name": "Następne noce"
+          }
+        }
+      },
+      "clouds": {
+        "name": "Chmury w nocy"
+      },
+      "moon": {
+        "name": "Oświetlenie Księżyca"
+      },
+      "iss_pass": {
+        "name": "Najbliższy przelot stacji kosmicznej",
+        "state_attributes": {
+          "until": {
+            "name": "Do"
+          },
+          "highest": {
+            "name": "Najwyżej nad horyzontem (°)"
+          }
+        }
+      },
+      "aurora": {
+        "name": "Zorza dziś w nocy",
+        "state": {
+          "none": "Bez szans",
+          "camera": "Możliwa na zdjęciach",
+          "horizon": "Możliwa nisko na niebie",
+          "high": "Możliwa wysoko na niebie"
+        }
+      },
+      "dark_from": {
+        "name": "Ciemno od",
+        "state_attributes": {
+          "until": {
+            "name": "Do"
+          }
+        }
+      }
+    }
+  }
+}

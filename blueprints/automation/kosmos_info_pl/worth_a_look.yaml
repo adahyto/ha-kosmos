@@ -1,0 +1,41 @@
+blueprint:
+  name: "Kosmos: worth a look tonight"
+  description: >-
+    Sends one message in the evening when the sky is worth a look tonight.
+    Jedna wiadomość wieczorem, gdy dziś warto popatrzeć w niebo.
+  domain: automation
+  author: adahyto
+  homeassistant:
+    min_version: 2026.3.0
+  source_url: https://github.com/adahyto/ha-kosmos/blob/main/blueprints/automation/kosmos_info_pl/worth_a_look.yaml
+  input:
+    worth:
+      name: "Worth a look tonight / Warto dziś popatrzeć"
+      selector:
+        entity:
+          filter:
+            - integration: kosmos_info_pl
+              domain: binary_sensor
+    at:
+      name: "At what time / O której"
+      default: "18:00:00"
+      selector:
+        time:
+    action:
+      name: "What to do / Co zrobić"
+      description: "For example a notification on the phone. / Na przykład powiadomienie w telefonie."
+      selector:
+        action:
+
+mode: single
+
+triggers:
+  - trigger: time
+    at: !input at
+
+conditions:
+  - condition: state
+    entity_id: !input worth
+    state: "on"
+
+actions: !input action

@@ -1,0 +1,12 @@
+{
+  "domain": "kosmos_info_pl",
+  "name": "Kosmos: tonight's sky",
+  "codeowners": ["@adahyto"],
+  "config_flow": true,
+  "documentation": "https://github.com/adahyto/ha-kosmos",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/adahyto/ha-kosmos/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
