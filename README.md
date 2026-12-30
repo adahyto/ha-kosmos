@@ -32,10 +32,8 @@ For seeing, transparency and other numbers for telescopes, have a look at
 
 You need Home Assistant 2026.3 or newer.
 
-1. In the Marketplace (HACS) open the menu ⋮ → **Custom repositories**, paste
-   `https://github.com/adahyto/ha-kosmos` and choose the type **Integration**.
-2. Find **Kosmos: tonight's sky**, download it and restart Home Assistant.
-3. **Settings → Devices & services → Add integration → Kosmos: tonight's sky.** The place is your home by default; you
+1. In the Marketplace (HACS) find **Kosmos: tonight's sky**, download it and restart Home Assistant.
+2. **Settings → Devices & services → Add integration → Kosmos: tonight's sky.** The place is your home by default; you
    can add more places.
 
 To install by hand, copy `custom_components/kosmos_info_pl` to the `custom_components` folder of your configuration
