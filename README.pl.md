@@ -29,10 +29,8 @@ Ocena pojawia się mniej więcej dwa dni wcześniej, gdy godzinowa prognoza chmu
 
 Potrzebny jest Home Assistant 2026.3 albo nowszy.
 
-1. W Marketplace (HACS) otwórz menu ⋮ → **Niestandardowe repozytoria**, wklej `https://github.com/adahyto/ha-kosmos`
-   i wybierz typ **Integracja**.
-2. Znajdź **Kosmos: tonight's sky**, pobierz i uruchom Home Assistant ponownie.
-3. **Ustawienia → Urządzenia i usługi → Dodaj integrację → Kosmos: niebo dziś w nocy.** Domyślnym miejscem jest Twój dom; możesz
+1. W Marketplace (HACS) znajdź **Kosmos: tonight's sky**, pobierz i uruchom Home Assistant ponownie.
+2. **Ustawienia → Urządzenia i usługi → Dodaj integrację → Kosmos: niebo dziś w nocy.** Domyślnym miejscem jest Twój dom; możesz
    dodać więcej miejsc.
 
 Ręcznie: skopiuj `custom_components/kosmos_info_pl` do katalogu `custom_components` w swojej konfiguracji i uruchom ponownie.
